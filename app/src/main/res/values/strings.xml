@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">eva1</string>
+
+    <string name="Pastel_de_choclo">Pastel de choclo</string>
+    <string name="Cazuela">Cazuela</string>
+    <string name="Comida">Comida:</string>
+    <string name="Propina">Propina:</string>
+    <string name="TOTAL">TOTAL:</string>
+</resources>
